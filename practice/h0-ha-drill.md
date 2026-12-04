@@ -55,7 +55,7 @@
 
 **6.** A pharmaceutical company claims its painkiller takes effect in **at most 20 minutes** on average. A regulator suspects it actually takes longer.
 
-**7.** A retail chain's historical mean daily sales is **$12,000**. Management wants to test whether a new marketing campaign **has changed** daily sales.
+**7.** A retail chain's historical mean daily sales is **\$12,000**. Management wants to test whether a new marketing campaign **has changed** daily sales.
 
 **8.** A bottled water producer claims each bottle contains **at least 600 ml**. A consumer association tests whether bottles are underfilled.
 

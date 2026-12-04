@@ -105,7 +105,7 @@ $$z_{\min} = \frac{5710 - 5940}{165.65} \approx \mathbf{-1.39} \qquad z_{\max} =
 | 方法 | 结论 |
 | --- | --- |
 | **L2：IQR Method**（上限 6276.25） | **6325 是 outlier** ✅ |
-| **L3：Z-score Method**（|z| > 3） | **没有 outlier** ❌（z = 2.32 < 3） |
+| **L3：Z-score Method**（$\lvert z \rvert > 3$） | **没有 outlier** ❌（z = 2.32 < 3） |
 
 **同一个数据、两种方法、结论不一样。这不是错，是本质区别：**
 

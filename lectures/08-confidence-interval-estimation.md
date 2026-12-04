@@ -85,7 +85,7 @@ $$\boxed{\textbf{Width} = 2 \times ME}$$
 
 ### 例题：Lloyd's Department Store
 
-**已知**：每周抽 n = 100；历史数据 σ = **$20**（known），总体正态；本周 **x̄ = $82**。求 95% 的 ME 与 CI。
+**已知**：每周抽 n = 100；历史数据 σ = **\$20**（known），总体正态；本周 **x̄ = \$82**。求 95% 的 ME 与 CI。
 
 **Step 1**：95% → α/2 = 0.025 → **z = 1.96**
 
@@ -202,7 +202,7 @@ $$\boxed{\bar{x} \pm t_{v,\alpha/2}\,\frac{s}{\sqrt{n}}} \qquad v = n-1$$
 
 ### 例题：信用卡债务
 
-**已知**：n = **70**，x̄ = **$9312**，s = **$4007**，σ unknown，求 95% CI
+**已知**：n = **70**，x̄ = **\$9312**，s = **\$4007**，σ unknown，求 95% CI
 
 **Step 1**：df = 70 − 1 = **69**；95% → 0.025 列 → **t = 1.995**
 
@@ -213,7 +213,7 @@ $$\boxed{\bar{x} \pm t_{v,\alpha/2}\,\frac{s}{\sqrt{n}}} \qquad v = n-1$$
 $$\boxed{(\$8357,\ \$10267)}$$
 
 **Step 4 解释**：
-> We are **95% confident** that the mean credit card balance for **all U.S. households** is **between $8357 and $10267**.
+> We are **95% confident** that the mean credit card balance for **all U.S. households** is **between \$8357 and \$10267**.
 
 **两个细节**：题目给 **s** 就必须用 **t**；n = 70 虽不小，但 σ unknown 时标准做法**仍用 t**。
 
