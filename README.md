@@ -39,7 +39,7 @@
 | 7 | Sampling and Sampling Distributions | [07 · 抽样与抽样分布](lectures/07-sampling-and-sampling-distributions.md) |
 | 8 | Estimation and Confidence Intervals | [08 · 置信区间估计](lectures/08-confidence-interval-estimation.md) |
 | 9 | Hypothesis Tests (Part One) | [09 · 假设检验（一）](lectures/09-hypothesis-tests-part-1.md) |
-| 10 | Hypothesis Tests (Part Two) | *（尚未整理）* |
+| 10 | Hypothesis Tests (Part Two) | [10 · 假设检验（二）](lectures/10-hypothesis-tests-part-2.md) |
 | 11 | Revision and Preparation for Final Exam | *（尚未整理）* |
 
 ### 工具与练习
@@ -47,7 +47,7 @@
 | 文件 | 内容 |
 | --- | --- |
 | [reference/module-briefing.md](reference/module-briefing.md) | 课程说明会整理：考核结构、时间表、计算器清单、Do / Don't |
-| [reference/formula-cheatsheet.md](reference/formula-cheatsheet.md) | **公式速查表**：L1–L9 全部核心公式一页打包 |
+| [reference/formula-cheatsheet.md](reference/formula-cheatsheet.md) | **公式速查表**：L1–L10 全部核心公式一页打包 |
 | [practice/h0-ha-drill.md](practice/h0-ha-drill.md) | **H₀ / Hₐ 专项练习**：16 题 + 答案 + 关键词对照 |
 | [seminar/seminar-02-solutions.md](seminar/seminar-02-solutions.md) | Seminar 2 参考答案（连续分布 + 抽样分布） |
 
@@ -103,7 +103,7 @@ L10 假设检验（二）：σ unknown → t、比例检验、两总体
 
 ## 五、待补与说明
 
-- **L10 / L11** 尚未整理。
+- **L11（Revision）** 尚未整理 —— 官方复习 PPT 本身就是全课总结，可以直接用。
 - 讲义中的例题数字均与课件（SOLUTIONS 版）核对过；如与你的 PPT 版本有差异，**以你手上的 PPT 为准**。
 - 少数课件页面存在排版笔误（例如 L2 的 Key Formulas 页把 Population Mean 写成了 x̄），讲义中已按数学上正确的形式写出，并在对应位置注明。
 
