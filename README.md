@@ -33,7 +33,7 @@
 | 1 | Introduction to Data and Statistics · Data Visualization | [01 · 数据与统计入门](lectures/01-intro-data-and-statistics.md) |
 | 2 | Descriptive Statistics (Part One) · Location & Variability | [02 · 描述统计（一）](lectures/02-descriptive-statistics-part-1.md) |
 | 3 | Descriptive Statistics (Part Two) · Covariance & Correlation | [03 · 描述统计（二）](lectures/03-descriptive-statistics-part-2.md) |
-| 4 | Conditional Probability and Bayes' Theorem | *（尚未整理，见下方"待补"）* |
+| 4 | Conditional Probability and Bayes' Theorem | [04 · 概率与贝叶斯](lectures/04-introduction-to-probability.md) |
 | 5 | Discrete Probability Distributions | [05 · 离散概率分布](lectures/05-discrete-probability-distributions.md) |
 | 6 | Continuous Probability Distributions | [06 · 连续概率分布](lectures/06-continuous-probability-distributions.md) |
 | 7 | Sampling and Sampling Distributions | [07 · 抽样与抽样分布](lectures/07-sampling-and-sampling-distributions.md) |
@@ -78,7 +78,7 @@ L2  描述统计（一）：mean, s, IQR, boxplot      ← n−1 自由度在此
      ↓
 L3  描述统计（二）：z-score, Chebyshev, covariance, correlation
      ↓
-L4  概率与贝叶斯（未整理）
+L4  概率与贝叶斯：条件概率 → 全概率 → 后验更新
      ↓
 L5  离散分布：binomial, Poisson               ← np(1−p) 在此出现
      ↓
@@ -103,7 +103,6 @@ L10 假设检验（二）：σ unknown → t、比例检验、两总体
 
 ## 五、待补与说明
 
-- **L4（Conditional Probability and Bayes' Theorem）** 尚未整理成讲义。这一章是 Ch 4: 4.1–4.5，考查重点是 posterior probability 与贝叶斯公式的分母（total probability）。
 - **L10 / L11** 尚未整理。
 - 讲义中的例题数字均与课件（SOLUTIONS 版）核对过；如与你的 PPT 版本有差异，**以你手上的 PPT 为准**。
 - 少数课件页面存在排版笔误（例如 L2 的 Key Formulas 页把 Population Mean 写成了 x̄），讲义中已按数学上正确的形式写出，并在对应位置注明。

@@ -59,7 +59,7 @@
 | **L1** | Week 3 | Introduction to Data and Statistics · Data Visualization | [01](../lectures/01-intro-data-and-statistics.md) |
 | **L2** | Week 4 | Descriptive Statistics (Part One) | [02](../lectures/02-descriptive-statistics-part-1.md) |
 | **L3** | Week 5 | Descriptive Statistics (Part Two) · Covariance & Correlation | [03](../lectures/03-descriptive-statistics-part-2.md) |
-| **L4** | Week 6 | Conditional Probability and Bayes' Theorem | *待补* |
+| **L4** | Week 6 | Conditional Probability and Bayes' Theorem | [04](../lectures/04-introduction-to-probability.md) |
 | **L5** | Week 7 | Discrete Probability Distributions | [05](../lectures/05-discrete-probability-distributions.md) |
 | **L6** | Week 8 | Continuous Probability Distributions | [06](../lectures/06-continuous-probability-distributions.md) |
 | **L7** | Week 9 | Sampling and Sampling Distributions | [07](../lectures/07-sampling-and-sampling-distributions.md) |

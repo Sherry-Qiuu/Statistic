@@ -73,6 +73,32 @@
 
 ---
 
+## 3.5 L4 · 概率与贝叶斯
+
+| 概念 | 公式 |
+| --- | --- |
+| **多步实验计数** | $N = n_1 n_2 \cdots n_k$ |
+| **Combinations** | $C(n,r) = \dfrac{n!}{r!\,(n-r)!}$ |
+| **Permutations** | $P(n,r) = \dfrac{n!}{(n-r)!} = C(n,r)\times r!$ |
+| **Complement** | $P(A) = 1 - P(A^c)$ |
+| **Addition law** | $P(A \cup B) = P(A) + P(B) - P(A \cap B)$ |
+| **Addition law（互斥）** | $P(A \cup B) = P(A) + P(B)$ |
+| **Conditional probability** | $P(A \mid B) = \dfrac{P(A\cap B)}{P(B)}$ |
+| **Multiplication law** | $P(A\cap B) = P(A)P(B\mid A)$ |
+| **Multiplication law（独立）** | $P(A\cap B) = P(A)P(B)$ |
+| **Total probability** | $P(B) = \sum_i P(A_i)P(B\mid A_i)$ |
+| **Bayes' theorem** | $P(A_i \mid B) = \dfrac{P(A_i)P(B\mid A_i)}{\sum_j P(A_j)P(B\mid A_j)}$ |
+
+| 判据 | 条件 |
+| --- | --- |
+| **互斥（mutually exclusive）** | $P(A\cap B) = 0$ |
+| **独立（independent）** | $P(A\mid B) = P(A)$，即 $P(A\cap B)=P(A)P(B)$ |
+
+> **贝叶斯表格四步**：① prior + conditional ② joint = prior × conditional ③ 分母 = Σ joint ④ posterior = joint ÷ 分母。
+> **后验必须相加 = 1**（用来验算）。
+
+---
+
 ## 4. L5 · 离散分布
 
 | 概念 | 公式 |
