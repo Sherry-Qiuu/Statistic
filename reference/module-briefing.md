@@ -66,7 +66,7 @@
 | **L8** | Week 10 | Estimation and Confidence Intervals | [08](../lectures/08-confidence-interval-estimation.md) |
 | **L9** | Week 11 | Hypothesis Testing (Part One) | [09](../lectures/09-hypothesis-tests-part-1.md) |
 | **L10** | Week 12 | Hypothesis Testing (Part Two) | [10](../lectures/10-hypothesis-tests-part-2.md) |
-| **L11** | Week 13 | Revision and Preparation for Final Exam | *待补* |
+| **L11** | Week 13 | Revision and Preparation for Final Exam | [11](../lectures/11-revision.md) |
 
 **机房课与研讨课**
 
@@ -103,7 +103,7 @@
 
 | 项目 | 内容 |
 | --- | --- |
-| **时长** | **One 2-hour exam** |
+| **时长** | **2027 January 6, 9:30–11:30am（2 小时）** |
 | **形式** | **Independent written test** |
 | **Section A** | **10 MCQs（30 marks）** → 每题 3 分 |
 | **Section B** | **5 big numerical questions（70 marks）** → 每题 14 分 |

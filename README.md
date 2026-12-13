@@ -14,7 +14,7 @@
 | **Module** | Introduction to Statistics 1 |
 | **Code** | **BUSIF043**（10 credits） |
 | **Assessment** | **Final Exam 100%**（无作业、无期中） |
-| **Exam** | **2 小时**，Section A **10 道 MCQ（30 分）** + Section B **5 道计算大题（70 分）** |
+| **Exam** | **2027 January 6, 9:30–11:30am（2 小时）**<br>Section A **10 道 MCQ（30 分，每题 3 分）** + Section B **5 道计算大题（70 分）**<br>**考 L2–L10 的内容（L1 不在范围内）** |
 | **Pass mark** | **40 / 100**（低于 40 需参加 summer resit） |
 | **公式与表格** | **Formulae sheet 与概率分布表随卷提供**，不需要默写公式 |
 | **Calculator** | 仅限 **approved list**（如 Casio FX-82 系列）；使用未批准计算器 → **zero mark + academic misconduct** |
@@ -40,7 +40,7 @@
 | 8 | Estimation and Confidence Intervals | [08 · 置信区间估计](lectures/08-confidence-interval-estimation.md) |
 | 9 | Hypothesis Tests (Part One) | [09 · 假设检验（一）](lectures/09-hypothesis-tests-part-1.md) |
 | 10 | Hypothesis Tests (Part Two) | [10 · 假设检验（二）](lectures/10-hypothesis-tests-part-2.md) |
-| 11 | Revision and Preparation for Final Exam | *（尚未整理）* |
+| 11 | Revision and Preparation for Final Exam | [11 · 复习与考试准备](lectures/11-revision.md) |
 
 ### 工具与练习
 
@@ -101,15 +101,31 @@ L10 假设检验（二）：σ unknown → t、比例检验、两总体
 
 ---
 
-## 五、待补与说明
+## 五、说明
 
-- **L11（Revision）** 尚未整理 —— 官方复习 PPT 本身就是全课总结，可以直接用。
+- **L1–L11 已全部整理完毕**（L11 是复习课，含考试说明 + 5 道样题全解）。
 - 讲义中的例题数字均与课件（SOLUTIONS 版）核对过；如与你的 PPT 版本有差异，**以你手上的 PPT 为准**。
 - 少数课件页面存在排版笔误（例如 L2 的 Key Formulas 页把 Population Mean 写成了 x̄），讲义中已按数学上正确的形式写出，并在对应位置注明。
 
 ---
 
-## 六、License / 使用范围
+## 六、考前必读
+
+**Section B 的五道大题 = 五个主题**（课件第 13 页）：
+
+| # | 主题 | 对应讲义 |
+| --- | --- | --- |
+| 1 | **Descriptive Statistics: Numerical Measures** | [02](lectures/02-descriptive-statistics-part-1.md) · [03](lectures/03-descriptive-statistics-part-2.md) |
+| 2 | **Conditional Probability and Bayes' Theorem** | [04](lectures/04-introduction-to-probability.md) |
+| 3 | **Discrete and Continuous Probability Distributions** | [05](lectures/05-discrete-probability-distributions.md) · [06](lectures/06-continuous-probability-distributions.md) |
+| 4 | **Sampling Distributions and Interval Estimations** | [07](lectures/07-sampling-and-sampling-distributions.md) · [08](lectures/08-confidence-interval-estimation.md) |
+| 5 | **Hypothesis Tests about Mean and Proportion** | [09](lectures/09-hypothesis-tests-part-1.md) · [10](lectures/10-hypothesis-tests-part-2.md) |
+
+**另有**：[H₀/Hₐ 专项练习](practice/h0-ha-drill.md) · [公式速查表](reference/formula-cheatsheet.md) · [考试说明整理](reference/module-briefing.md)
+
+---
+
+## 七、License / 使用范围
 
 个人学习整理，非官方教材。内容基于课堂 PPT 与 Camm et al. (2024) 教材，版权归原作者与出版社所有，仅供复习参考。
 
